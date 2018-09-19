@@ -1,15 +1,15 @@
 Collections in database:
 
-### bait_set-collection 
+### 1. bait_set-collection 
 
 Information about bait-set
-1. _id: baitSet_id
-2. version: 								
-3. genomic_build:							
-4. added_by:							
-5. genes: [gene_id1, gene_id2 … ]			
-6. intervals: [interval_id1, interval_id2 … ]		
-7. baits: [bait_id1, bait_id2 … ]    }				
+_id: baitSet_id
+version: 								
+genomic_build:							
+added_by:							
+genes: [gene_id1, gene_id2 … ]			
+intervals: [interval_id1, interval_id2 … ]		
+baits: [bait_id1, bait_id2 … ]    }				
 			
 1. created automatically in mongo
 2. automatically when adding a version of an already existing bait-set
