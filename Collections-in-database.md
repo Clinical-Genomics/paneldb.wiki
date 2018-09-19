@@ -24,22 +24,27 @@ bait_set: [ baitSet_id1, baitSet_id2 ]
 genes: [ gene_id1, gene_id2 ]
 ```			
 
-###user:
+###user-collection:
+
 registered user of tool
 
-{	_id: 
-	rights:  (for example admin/user/guest) }
+```
+_id: 
+rights:  (for example admin/user/guest) 
+```
 
-###genes: (imported from Scout?)
+###genes-collection (imported from Scout?)
 
-{	id: gene_id
-	exons: [ chr:  
-		start: 
-		stop: ]
-	chr:
-	start:
-	stop:    
-	transcripts:  ]
+```
+id: gene_id
+exons: [ chr:  
+	start: 
+	stop: ]
+chr:
+start:
+stop:    
+transcripts:  
+``
 
 
 
