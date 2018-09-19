@@ -2,21 +2,15 @@ Collections in database:
 
 ### 1. bait_set-collection 
 
-* _id: baitSet_id
-* version: 								
-* genomic_build:							
-* added_by:							
-* genes: [gene_id1, gene_id2 … ]			
-* intervals: [interval_id1, interval_id2 … ]		
-* baits: [bait_id1, bait_id2 … ] 				
-			
-1. created automatically in mongo
-2. automatically when adding a version of an already existing bait-set
-3. from bed-file or web-app
-4. from web-app (logged in user)
-5. imported from Scout?
-6. from bed-file
-7. from bait-set collection
+```
+_id: baitSet_id
+version: 								
+genomic_build:							
+added_by:							
+genes: [gene_id1, gene_id2 … ]			
+intervals: [interval_id1, interval_id2 … ]		
+baits: [bait_id1, bait_id2 … ]
+``` 				
 
 ### 2. baits-collection
 
@@ -27,7 +21,7 @@ chr:
 chr_start: 
 chr_stop: 
 bait_set: [ baitSet_id1, baitSet_id2 ]		
-genes: [ gene_id1, gene_id2 ]    ]
+genes: [ gene_id1, gene_id2 ]
 ```			
 
 ###user:
