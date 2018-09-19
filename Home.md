@@ -1,3 +1,5 @@
-1. Database Collections
+# paneldb
+
+## 1. Database Collections
 
 [[Collections in database]]
