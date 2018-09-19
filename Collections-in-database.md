@@ -20,11 +20,11 @@ Collections in database:
 
 ### 2. baits-collection
 
-```_id: build_chr_start_stop								
-genomic_build:	from web-app when importing the baits
-chr: from bed-file
-chr_start: from bed-file
-chr_stop: from bed-file
+```* _id: * build_chr_start_stop								
+genomic_build:	
+chr: 
+chr_start: 
+chr_stop: 
 bait_set: [ baitSet_id1, baitSet_id2 …]		
 genes: [ gene_id1, gene_id2 … ]    ]```			from Scout, decided from chr_start and stop?	
 
