@@ -1,15 +1,24 @@
-Collections in database
+Collections in database:
 
-###bait_set 
+###bait_set-collection 
+
 Information about bait-set
-{ 	_id:	baitSet_id							created automatically in mongo
-	version: 								from ?
-	genomic_build:							from bed-file or web-app
-	added_by:							from web-app
-	genes: [gene_id1, gene_id2 … ]			imported from Scout?
-	intervals: [interval_id1, interval_id2 … ]		from bed-file
-	baits: [bait_id1, bait_id2 … ]    }				from bed-file
+1. _id: baitSet_id
+2. version: 								
+3. genomic_build:							
+4. added_by:							
+5. genes: [gene_id1, gene_id2 … ]			
+6. intervals: [interval_id1, interval_id2 … ]		
+7. baits: [bait_id1, bait_id2 … ]    }				
 			
+1. created automatically in mongo
+2. automatically when adding a version of an already existing bait-set
+3. from bed-file or web-app
+4. from web-app (logged in user)
+5. imported from Scout?
+6. from bed-file
+7. from bait-set collection
+
 ###baits:
 
 {	_id: 	build_chr_start_stop								created in mongo
