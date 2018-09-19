@@ -55,7 +55,7 @@ _id:
 start:
 stop:
 genes: [ gene_id1, gene_id2 … ]
-covered_baits: [ bait_id1, bait_id2 … ]   }
+covered_baits: [ bait_id1, bait_id2 … ]
 ```
 
 
