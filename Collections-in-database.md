@@ -24,7 +24,7 @@ bait_set: [ baitSet_id1, baitSet_id2 ]
 genes: [ gene_id1, gene_id2 ]
 ```			
 
-###user-collection:
+### user-collection:
 
 registered user of tool
 
@@ -33,7 +33,7 @@ _id:
 rights:  (for example admin/user/guest) 
 ```
 
-###genes-collection (imported from Scout?)
+### genes-collection (imported from Scout?)
 
 ```
 id: gene_id
@@ -44,22 +44,23 @@ chr:
 start:
 stop:    
 transcripts:  
-``
+```
 
 
 
-###???  intervals:   ???
+### intervals-collection   ???
 
-{	_id:
-	start:
-	stop:
-	genes: [ gene_id1, gene_id2 … ]
-	covered_baits: [ bait_id1, bait_id2 … ]   }
-
-
-
-###hotspots:
+```
+_id:
+start:
+stop:
+genes: [ gene_id1, gene_id2 … ]
+covered_baits: [ bait_id1, bait_id2 … ]   }
+```
 
 
+### hotspots-collection
 
-###performance:
+
+
+### performance-collection
