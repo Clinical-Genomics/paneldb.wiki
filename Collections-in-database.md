@@ -18,15 +18,15 @@ Collections in database:
 6. from bed-file
 7. from bait-set collection
 
-###baits:
+### 2. baits-collection
 
-{	_id: 	build_chr_start_stop								created in mongo
-	genomic_build:						from web-app when importing the baits
-	chr:									from bed-file
-	chr_start:								from bed-file
-	chr_stop:								from bed-file
-	bait_set: [ baitSet_id1, baitSet_id2 …]		from bed-file import, created in 		bait_set while importing bed-file
-	genes: [ gene_id1, gene_id2 … ]    ]			from Scout, decided from chr_start and stop?	
+```_id: build_chr_start_stop								
+genomic_build:	from web-app when importing the baits
+chr: from bed-file
+chr_start: from bed-file
+chr_stop: from bed-file
+bait_set: [ baitSet_id1, baitSet_id2 …]		
+genes: [ gene_id1, gene_id2 … ]    ]```			from Scout, decided from chr_start and stop?	
 
 ###user:
 registered user of tool
