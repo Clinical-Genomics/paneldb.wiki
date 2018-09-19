@@ -20,7 +20,7 @@ Collections in database:
 
 ### 2. baits-collection
 
-``` _id: build_chr_start_stop								
+```_id: build_chr_start_stop								
 genomic_build:	
 chr: 
 chr_start: 
