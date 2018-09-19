@@ -20,13 +20,13 @@ Collections in database:
 
 ### 2. baits-collection
 
-```* _id: * build_chr_start_stop								
+``` _id: build_chr_start_stop								
 genomic_build:	
 chr: 
 chr_start: 
 chr_stop: 
-bait_set: [ baitSet_id1, baitSet_id2 …]		
-genes: [ gene_id1, gene_id2 … ]    ]```			from Scout, decided from chr_start and stop?	
+bait_set: [ baitSet_id1, baitSet_id2 ]		
+genes: [ gene_id1, gene_id2 ]    ]```			
 
 ###user:
 registered user of tool
